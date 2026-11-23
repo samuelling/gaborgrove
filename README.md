@@ -70,7 +70,7 @@ The controls sit in a shelf that slides in from the right edge and hangs below t
 
 ## Invisible Hands
 
-Gabor Grove works with [Invisible Hands](https://samuelling.github.io/InvisibleHands/): someone elsewhere can move its controls and read its outputs. It carries the Invisible Hands mark (the little knob), drawn by the library, in these places:
+Gabor Grove works with [Invisible Hands](https://linglab.org/invisiblehands/): someone elsewhere can move its controls and read its outputs. It carries the Invisible Hands mark (the little knob), drawn by the library, in these places:
 
 - an **Invisible Hands** badge at the top right, always on screen. The mark is grey until linked; a number counts the other apps in the room; the mark's orange ink jumps whenever a remote hand moves something.
 - an **Invisible Hands** card at the top of the controls shelf, with the same state in words.
@@ -88,7 +88,7 @@ Other pages, or MIDI gear, can play Gabor Grove's sliders and read its motion ba
 **From another page** (any origin). Open or frame Gabor Grove, then post messages to that window:
 
 ```js
-const gg = window.open('https://samuelling.github.io/GaborGrove/?cv', 'gabor-grove');   // or iframe.contentWindow, with ?embed to hide the interface
+const gg = window.open('https://linglab.org/gaborgrove/?cv', 'gabor-grove');   // or iframe.contentWindow, with ?embed to hide the interface
 
 gg.postMessage({ type: 'gg:set', param: 'spatialFreq', value: 0.73 }, '*');   // 0..1, absolute slider position
 gg.postMessage({ type: 'gg:mod', param: 'contrast',    value: lfo  }, '*');   // -1..1, added to where the slider sits
